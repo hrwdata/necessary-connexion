@@ -53,6 +53,14 @@ the core definitions and the included examples.
 - `NecessaryConnexion/Examples/FlameHeat.lean`
   A positive finite model supporting `Cause1`, `Cause2`, and
   `NecessaryConnexion`.
+- `NecessaryConnexion/Examples/VolitionBody.lean`
+  A will/body example where one command is followed by motion and another is
+  not.
+- `NecessaryConnexion/Examples/VolitionIdea.lean`
+  A will/idea example separating a successful recollection from a failed one.
+- `NecessaryConnexion/Examples/VibrationSound.lean`
+  A positive model of Hume's vibration-and-sound example for the two cause
+  definitions.
 
 ## Validation
 

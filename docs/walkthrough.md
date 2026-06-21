@@ -21,6 +21,9 @@ regularity to habit, that bridge is kept explicit in
   `SectionVII.CauseDefinitions`.
 - A finite billiards countermodel in `Examples.Billiards`.
 - A finite flame/heat model in `Examples.FlameHeat`.
+- A finite volition/body model in `Examples.VolitionBody`.
+- A finite volition/idea model in `Examples.VolitionIdea`.
+- A vibration/sound model in `Examples.VibrationSound`.
 
 ## Non-goals
 
@@ -33,7 +36,7 @@ regularity to habit, that bridge is kept explicit in
 
 If you want to extend the project, the most natural next files are:
 
-1. `Examples/VolitionBody.lean` for the will/body case.
-2. `Examples/VolitionIdea.lean` for the will/idea case.
-3. A similarity relation on event-types if you want to model Hume's language
+1. A similarity relation on event-types if you want to model Hume's language
    about "similar objects" more directly than simple event-type equality.
+2. A comparison module for occasionalism if you want to formalize the
+   non-core theological debate separately from the causal core.

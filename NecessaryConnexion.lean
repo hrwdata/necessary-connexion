@@ -5,4 +5,7 @@ import NecessaryConnexion.SectionVII.PositiveArgument
 import NecessaryConnexion.SectionVII.InterpretiveBridge
 import NecessaryConnexion.Examples.Billiards
 import NecessaryConnexion.Examples.FlameHeat
+import NecessaryConnexion.Examples.VolitionBody
+import NecessaryConnexion.Examples.VolitionIdea
+import NecessaryConnexion.Examples.VibrationSound
 import NecessaryConnexion.SectionVII.NegativeArguments
