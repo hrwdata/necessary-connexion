@@ -1,0 +1,6 @@
+name = "necessary_connexion"
+version = "0.1.0"
+defaultTargets = ["NecessaryConnexion"]
+
+[[lean_lib]]
+name = "NecessaryConnexion"

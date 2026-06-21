@@ -1,0 +1,16 @@
+/.lake/
+
+# Local environment files
+.env
+.env.*
+!.env.example
+
+# Editor and OS artifacts
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Local logs and temp files
+*.log
+*.tmp
