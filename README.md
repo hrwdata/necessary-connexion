@@ -80,5 +80,10 @@ The repository includes a local copy of the source text at
 on Section VII, paragraphs 48-61. The upstream Project Gutenberg text and its
 associated notice material are retained in that file.
 
+## Citation and License
+
+Citation metadata is provided in `CITATION.cff`. The repository is licensed
+under Apache-2.0; see `LICENSE`.
+
 See [docs/source_map.md](docs/source_map.md) for the source-to-declaration map
 and [docs/walkthrough.md](docs/walkthrough.md) for scope and extension notes.

@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite it using the metadata below."
+title: "Necessary Connexion"
+type: software
+authors:
+  - name: "Necessary Connexion maintainers"
+license: "Apache-2.0"
+abstract: "Lean 4 formalization of a narrow reconstruction of Hume's account of necessary connexion in Section VII of An Enquiry concerning Human Understanding."
+keywords:
+  - "Lean 4"
+  - "formalization"
+  - "David Hume"
+  - "causation"
